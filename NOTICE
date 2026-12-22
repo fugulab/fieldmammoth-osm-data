@@ -1,0 +1,24 @@
+fieldmammoth-osm-data
+
+The source code in this repository is licensed under the MIT License (see LICENSE).
+
+The MIT License does not cover the data in this repository or the data this code
+downloads and produces:
+
+- OpenStreetMap data
+  © OpenStreetMap contributors
+  Available under the Open Database License 1.0 (ODbL).
+  https://www.openstreetmap.org/copyright
+  https://opendatacommons.org/licenses/odbl/1-0/
+  Regional extracts are downloaded from Geofabrik (https://download.geofabrik.de/),
+  which redistributes OpenStreetMap data under the same license.
+
+  The files built from it (mapdata.mbtiles, searchindex.sqlite) contain
+  OpenStreetMap data and are likewise © OpenStreetMap contributors, ODbL 1.0.
+  Both files carry this attribution and license in their metadata.
+
+- Wikidata
+  data/meizan.json is a snapshot of the lists of famous Japanese mountains
+  (日本百名山, 日本二百名山, 日本三百名山) taken from Wikidata
+  (https://www.wikidata.org/), whose structured data is available under CC0 1.0.
+  https://creativecommons.org/publicdomain/zero/1.0/
